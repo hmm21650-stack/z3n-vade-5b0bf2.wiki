@@ -1,0 +1,14 @@
+== Test Creole XSS
+
+=== Raw HTML
+<img src=x onerror=alert(1)>
+<script>alert(1)</script>
+<svg onload=alert(1)>
+
+=== Creole link
+[[javascript:alert(1)|click]]
+[[data:text/html,<script>alert(1)</script>|data]]
+
+=== Creole image
+{{javascript:alert(1)|alt}}
+{{data:text/html,<script>alert(1)</script>|alt}}
