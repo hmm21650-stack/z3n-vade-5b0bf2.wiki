@@ -1,0 +1,38 @@
+h1. Test Textile XSS
+
+h2. Notextile blocks
+
+notextile. <img src=x onerror=alert(1)>
+
+notextile. <script>alert(document.domain)</script>
+
+notextile. <svg onload=alert(1)>
+
+h2. No-textile inline
+
+==<img src=x onerror=alert(1)>==
+
+==<script>alert(1)</script>==
+
+h2. Textile link
+
+"click":javascript:alert(1)
+
+"click":data:text/html,<script>alert(1)</script>
+
+h2. Textile image
+
+!javascript:alert(1)!
+
+h2. Raw div
+
+<div onmouseover="alert(1)">test</div>
+
+h2. Style attribute
+
+%{color:red;background:url(javascript:alert(1))}test%
+
+h2. Table cell injection
+
+|_. Header |
+| <img src=x onerror=alert(1)> |
