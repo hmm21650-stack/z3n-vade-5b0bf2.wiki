@@ -1,1 +1,1 @@
-<img src=x onerror=z3nflow-swk1>"><z3nflow-swk1>{{z3nflow-swk1}}
+<img src=x onerror=z3ncx1>test<img src=testpage><img src="relative"><a href=somepage>link</a>
