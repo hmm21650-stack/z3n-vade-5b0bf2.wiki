@@ -1,0 +1,30 @@
+Test RST XSS
+============
+
+Raw HTML Directive
+------------------
+
+.. raw:: html
+
+   <img src=x onerror=alert(1)>
+   <script>alert(document.domain)</script>
+   <svg onload=alert(1)>
+
+Role Injection
+--------------
+
+:raw-html:`<script>alert(1)</script>`
+
+Substitution
+------------
+
+.. |test| raw:: html
+
+   <img src=x onerror=alert(1)>
+
+Use it: |test|
+
+Link
+----
+
+`click <javascript:alert(1)>`_
